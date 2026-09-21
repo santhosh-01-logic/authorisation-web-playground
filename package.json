@@ -1,0 +1,16 @@
+{
+  "name": "nexora-authz-lab",
+  "version": "1.0.0",
+  "description": "A realistic SaaS authorization testing training environment.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "seed": "node src/cli.js seed",
+    "reset": "node src/cli.js reset",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
