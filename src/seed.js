@@ -314,7 +314,10 @@ function buildScenarioCandidates(db, rng) {
   const alphaPrivateDoc = db.documents.find((d) => d.orgId === orgA.id && d.visibility === "private");
   const alphaPrivateFile = db.files.find((f) => f.orgId === orgA.id && f.visibility === "private");
   const alphaTicket = db.supportTickets.find((t) => t.requesterId === user("eve").id);
-  const alphaTask = db.tasks.find((t) => t.assigneeId === user("charlie").id);
+  const alphaTask = db.tasks.find((task) => {
+    const project = db.projects.find((item) => item.id === task.projectId);
+    return task.assigneeId === user("charlie").id && project?.ownerId !== user("david").id;
+  });
   const alphaWebhook = db.webhooks.find((w) => w.orgId === orgA.id);
   const alphaIntegration = db.integrations.find((i) => i.orgId === orgA.id);
   const betaCustomer = db.customers.find((c) => c.orgId === orgB.id);

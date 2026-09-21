@@ -1,44 +1,44 @@
 {
   "schemaVersion": 1,
-  "seededAt": "2026-09-21T12:59:29.192Z",
-  "seed": "1789995569188-3QLGlj-LAh0",
+  "seededAt": "2026-09-21T15:27:03.792Z",
+  "seed": "1790004423785-u6mtW3lJzHU",
   "organizations": [
     {
-      "id": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "name": "Bluebird Logistics",
-      "slug": "bluebird-logistics",
+      "id": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "name": "LumaForge Studio",
+      "slug": "lumaforge-studio",
       "plan": "Business",
       "status": "active",
-      "logo": "/assets/org-a.svg",
-      "createdAt": "2026-02-17T12:59:29.189Z",
+      "logo": "/assets/org-b.svg",
+      "createdAt": "2025-11-11T15:27:03.787Z",
+      "settings": {
+        "domainRestriction": true,
+        "defaultProjectVisibility": "organization",
+        "sessionTimeoutMinutes": 30,
+        "invoiceApprovals": false,
+        "auditRetentionDays": 90
+      }
+    },
+    {
+      "id": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "name": "Aster Retail Group",
+      "slug": "aster-retail-group",
+      "plan": "Free",
+      "status": "active",
+      "logo": "/assets/org-b.svg",
+      "createdAt": "2025-07-03T15:27:03.788Z",
       "settings": {
         "domainRestriction": false,
         "defaultProjectVisibility": "organization",
         "sessionTimeoutMinutes": 60,
         "invoiceApprovals": true,
-        "auditRetentionDays": 90
-      }
-    },
-    {
-      "id": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "name": "Keystone Analytics",
-      "slug": "keystone-analytics",
-      "plan": "Free",
-      "status": "active",
-      "logo": "/assets/org-b.svg",
-      "createdAt": "2025-07-05T12:59:29.189Z",
-      "settings": {
-        "domainRestriction": true,
-        "defaultProjectVisibility": "organization",
-        "sessionTimeoutMinutes": 30,
-        "invoiceApprovals": true,
-        "auditRetentionDays": 90
+        "auditRetentionDays": 180
       }
     }
   ],
   "users": [
     {
-      "id": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "id": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "handle": "alice",
       "name": "Alice Morgan",
       "displayName": "Alice",
@@ -49,10 +49,10 @@
       "status": "active",
       "notificationEmail": "alice.morgan@example.test",
       "mfaEnabled": false,
-      "createdAt": "2026-01-24T12:59:29.190Z"
+      "createdAt": "2026-01-24T15:27:03.788Z"
     },
     {
-      "id": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "4da33fec-a245-45bf-992c-98197a04cff6",
       "handle": "bob",
       "name": "Bob Reed",
       "displayName": "Bob",
@@ -63,10 +63,10 @@
       "status": "active",
       "notificationEmail": "bob.reed@example.test",
       "mfaEnabled": true,
-      "createdAt": "2026-01-25T12:59:29.190Z"
+      "createdAt": "2026-01-25T15:27:03.788Z"
     },
     {
-      "id": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "handle": "charlie",
       "name": "Charlie Khan",
       "displayName": "Charlie",
@@ -77,10 +77,10 @@
       "status": "active",
       "notificationEmail": "charlie.khan@example.test",
       "mfaEnabled": true,
-      "createdAt": "2026-01-26T12:59:29.190Z"
+      "createdAt": "2026-01-26T15:27:03.788Z"
     },
     {
-      "id": "1bb9ecdb-0de6-4968-939d-2988c903e907",
+      "id": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "handle": "david",
       "name": "David Park",
       "displayName": "David",
@@ -91,10 +91,10 @@
       "status": "active",
       "notificationEmail": "david.park@example.test",
       "mfaEnabled": false,
-      "createdAt": "2026-01-27T12:59:29.190Z"
+      "createdAt": "2026-01-27T15:27:03.788Z"
     },
     {
-      "id": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
+      "id": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
       "handle": "eve",
       "name": "Eve Stone",
       "displayName": "Eve",
@@ -105,10 +105,10 @@
       "status": "active",
       "notificationEmail": "eve.stone@example.test",
       "mfaEnabled": true,
-      "createdAt": "2026-01-28T12:59:29.190Z"
+      "createdAt": "2026-01-28T15:27:03.788Z"
     },
     {
-      "id": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
+      "id": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
       "handle": "frank",
       "name": "Frank Hayes",
       "displayName": "Frank",
@@ -119,10 +119,10 @@
       "status": "active",
       "notificationEmail": "frank.hayes@example.test",
       "mfaEnabled": true,
-      "createdAt": "2026-01-29T12:59:29.190Z"
+      "createdAt": "2026-01-29T15:27:03.788Z"
     },
     {
-      "id": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "95745fdc-ce3d-43da-9113-301186699c02",
       "handle": "grace",
       "name": "Grace Lin",
       "displayName": "Grace",
@@ -133,10 +133,10 @@
       "status": "active",
       "notificationEmail": "grace.lin@example.test",
       "mfaEnabled": false,
-      "createdAt": "2026-01-30T12:59:29.190Z"
+      "createdAt": "2026-01-30T15:27:03.788Z"
     },
     {
-      "id": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "handle": "henry",
       "name": "Henry Diaz",
       "displayName": "Henry",
@@ -147,177 +147,215 @@
       "status": "active",
       "notificationEmail": "henry.diaz@example.test",
       "mfaEnabled": true,
-      "createdAt": "2026-01-31T12:59:29.190Z"
+      "createdAt": "2026-01-31T15:27:03.788Z"
     }
   ],
   "memberships": [
     {
-      "id": "9b53d03d-07f0-46b1-ac90-5e7d0bc4b251",
-      "userId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "b4a9c699-2aca-4bc2-97fa-92c20d7d026b",
+      "userId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "role": "owner",
       "title": "Workspace owner",
       "status": "active",
-      "joinedAt": "2026-06-15T12:59:29.190Z"
+      "joinedAt": "2026-03-16T15:27:03.788Z"
     },
     {
-      "id": "477592c4-9d45-4dd5-8e60-ccbd10269f78",
-      "userId": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "7883e298-7004-4eb6-af5b-da440fb6d3c8",
+      "userId": "4da33fec-a245-45bf-992c-98197a04cff6",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "role": "admin",
       "title": "Operations administrator",
       "status": "active",
-      "joinedAt": "2026-08-13T12:59:29.190Z"
+      "joinedAt": "2026-07-22T15:27:03.788Z"
     },
     {
-      "id": "73e59947-f0ec-4c7e-8b8f-ad7833a48d4a",
-      "userId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "5fe544d8-1734-45e8-a9ed-716b1893b636",
+      "userId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "role": "manager",
       "title": "Delivery manager",
       "status": "active",
-      "joinedAt": "2026-07-19T12:59:29.190Z"
+      "joinedAt": "2026-06-04T15:27:03.788Z"
     },
     {
-      "id": "ae628156-67fe-4874-823f-e53026632f44",
-      "userId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "273f28cd-aec2-491c-9b82-502f8dd14edc",
+      "userId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "role": "member",
       "title": "Project contributor",
       "status": "active",
-      "joinedAt": "2026-03-02T12:59:29.190Z"
+      "joinedAt": "2026-02-25T15:27:03.788Z"
     },
     {
-      "id": "cbff0d6e-bbe1-479a-ac94-76356ef1e8cc",
-      "userId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "9417400c-f489-49e4-a98a-eb46ef788a81",
+      "userId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "role": "viewer",
       "title": "Read-only stakeholder",
       "status": "active",
-      "joinedAt": "2026-06-29T12:59:29.190Z"
+      "joinedAt": "2026-03-07T15:27:03.788Z"
     },
     {
-      "id": "ab4c03f6-106a-46db-8eb3-09bc25f48675",
-      "userId": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "1d610441-4094-4a96-a2be-953040315edd",
+      "userId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "role": "owner",
       "title": "Workspace owner",
       "status": "active",
-      "joinedAt": "2026-05-04T12:59:29.190Z"
+      "joinedAt": "2026-06-30T15:27:03.788Z"
     },
     {
-      "id": "6f613e34-fcdf-46c7-b532-55d868adf15c",
-      "userId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "b167ecaf-4f3a-43bb-84df-0c829d6e7a09",
+      "userId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "role": "admin",
       "title": "Operations administrator",
       "status": "active",
-      "joinedAt": "2026-06-15T12:59:29.190Z"
+      "joinedAt": "2026-04-30T15:27:03.788Z"
     },
     {
-      "id": "2e90f37a-5e50-41a1-9a88-6a67d1ec5da0",
-      "userId": "a488d681-610d-4059-acb5-2491269975be",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "b18b2000-18f6-4263-8455-62777dbfb452",
+      "userId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "role": "member",
       "title": "Project contributor",
       "status": "active",
-      "joinedAt": "2026-02-28T12:59:29.190Z"
+      "joinedAt": "2026-03-14T15:27:03.788Z"
     }
   ],
   "teams": [
     {
-      "id": "fccaac15-01aa-4290-af2e-7cdb3f3e67b1",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "97e04473-8905-4d2b-8ff0-66c9a64be9f6",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "name": "Launch Operations",
       "description": "Launch Operations coordination group",
       "memberIds": [
-        "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-        "a39e9909-26fe-4720-bf90-530fad8feea1",
-        "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
-        "1bb9ecdb-0de6-4968-939d-2988c903e907"
+        "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+        "4da33fec-a245-45bf-992c-98197a04cff6",
+        "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+        "3c95a13d-282a-4f08-ab3a-460faac318bf"
       ],
-      "createdAt": "2026-07-23T12:59:29.190Z"
+      "createdAt": "2026-07-23T15:27:03.788Z"
     },
     {
-      "id": "9dee2c61-cd0a-4ed5-94ec-d9aa3d82ae87",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "1f6f1cf4-751c-4d32-b36c-2d26738fcf07",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "name": "Finance Review",
       "description": "Finance Review coordination group",
       "memberIds": [
-        "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-        "a39e9909-26fe-4720-bf90-530fad8feea1",
-        "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97"
+        "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+        "4da33fec-a245-45bf-992c-98197a04cff6",
+        "ec792c07-6fc4-4573-b722-5ea9cf0d68de"
       ],
-      "createdAt": "2026-07-23T12:59:29.190Z"
+      "createdAt": "2026-07-23T15:27:03.788Z"
     },
     {
-      "id": "316dad2e-af1a-450d-8ddf-e2e46ee6c3d3",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "152df4c6-d695-4f51-8426-4f3317a96e65",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "name": "Customer Integrations",
       "description": "Customer Integrations coordination group",
       "memberIds": [
-        "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
-        "1bb9ecdb-0de6-4968-939d-2988c903e907"
+        "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+        "3c95a13d-282a-4f08-ab3a-460faac318bf"
       ],
-      "createdAt": "2026-07-23T12:59:29.190Z"
+      "createdAt": "2026-07-23T15:27:03.788Z"
     },
     {
-      "id": "fd49a952-6cf0-4273-9de7-965e1ef81df6",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "10528c8f-7774-4595-a0df-506103b3c8e2",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "name": "Market Expansion",
       "description": "Market Expansion coordination group",
       "memberIds": [
-        "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
-        "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-        "a488d681-610d-4059-acb5-2491269975be"
+        "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+        "95745fdc-ce3d-43da-9113-301186699c02",
+        "8688086e-cf7a-40eb-aee1-82535ef99a96"
       ],
-      "createdAt": "2026-07-23T12:59:29.190Z"
+      "createdAt": "2026-07-23T15:27:03.788Z"
     },
     {
-      "id": "e1530f7c-bff7-4038-b132-8b73058ff4d1",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "094f321a-ba3a-4d84-aa67-549147b7be82",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "name": "Billing Desk",
       "description": "Billing Desk coordination group",
       "memberIds": [
-        "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
-        "4a25b4c8-3905-4616-bf83-8137a97b3fdf"
+        "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+        "95745fdc-ce3d-43da-9113-301186699c02"
       ],
-      "createdAt": "2026-07-23T12:59:29.190Z"
+      "createdAt": "2026-07-23T15:27:03.788Z"
     }
   ],
   "projects": [
     {
-      "id": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "ref": "PRJ-5201",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "teamId": "fccaac15-01aa-4290-af2e-7cdb3f3e67b1",
-      "ownerId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "ref": "PRJ-5991",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "teamId": "97e04473-8905-4d2b-8ff0-66c9a64be9f6",
+      "ownerId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "name": "Acme onboarding command center",
       "summary": "Acme onboarding command center tracks milestones, operational decisions, and accountable owners.",
       "visibility": "private",
       "lifecycle": "active",
       "health": "at_risk",
-      "budgetCents": 6052046,
-      "updatedAt": "2026-09-19T21:59:29.190Z",
+      "budgetCents": 8084009,
+      "updatedAt": "2026-09-19T16:27:03.789Z",
       "settings": {
-        "clientVisible": false,
+        "clientVisible": true,
         "taskApprovalRequired": false,
         "externalSharing": false
       }
     },
     {
-      "id": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "ref": "PRJ-5945",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "teamId": "9dee2c61-cd0a-4ed5-94ec-d9aa3d82ae87",
-      "ownerId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "ref": "PRJ-5874",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "teamId": "1f6f1cf4-751c-4d32-b36c-2d26738fcf07",
+      "ownerId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "name": "Q4 receivables reconciliation",
       "summary": "Q4 receivables reconciliation tracks milestones, operational decisions, and accountable owners.",
       "visibility": "private",
       "lifecycle": "active",
       "health": "at_risk",
-      "budgetCents": 6811861,
-      "updatedAt": "2026-09-21T11:59:29.190Z",
+      "budgetCents": 4075777,
+      "updatedAt": "2026-09-19T13:27:03.789Z",
+      "settings": {
+        "clientVisible": true,
+        "taskApprovalRequired": false,
+        "externalSharing": true
+      }
+    },
+    {
+      "id": "5b326bba-598b-481e-b928-edbb80aac143",
+      "ref": "PRJ-1593",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "teamId": "152df4c6-d695-4f51-8426-4f3317a96e65",
+      "ownerId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
+      "name": "Warehouse API rollout",
+      "summary": "Warehouse API rollout tracks milestones, operational decisions, and accountable owners.",
+      "visibility": "team",
+      "lifecycle": "active",
+      "health": "watch",
+      "budgetCents": 8440985,
+      "updatedAt": "2026-09-21T02:27:03.789Z",
+      "settings": {
+        "clientVisible": false,
+        "taskApprovalRequired": false,
+        "externalSharing": true
+      }
+    },
+    {
+      "id": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "ref": "PRJ-5843",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "teamId": "97e04473-8905-4d2b-8ff0-66c9a64be9f6",
+      "ownerId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+      "name": "Executive launch dashboard",
+      "summary": "Executive launch dashboard tracks milestones, operational decisions, and accountable owners.",
+      "visibility": "organization",
+      "lifecycle": "active",
+      "health": "watch",
+      "budgetCents": 3033984,
+      "updatedAt": "2026-09-20T05:27:03.789Z",
       "settings": {
         "clientVisible": false,
         "taskApprovalRequired": true,
@@ -325,75 +363,37 @@
       }
     },
     {
-      "id": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "ref": "PRJ-2817",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "teamId": "316dad2e-af1a-450d-8ddf-e2e46ee6c3d3",
-      "ownerId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "name": "Warehouse API rollout",
-      "summary": "Warehouse API rollout tracks milestones, operational decisions, and accountable owners.",
-      "visibility": "team",
-      "lifecycle": "active",
-      "health": "watch",
-      "budgetCents": 961305,
-      "updatedAt": "2026-09-18T12:59:29.190Z",
-      "settings": {
-        "clientVisible": true,
-        "taskApprovalRequired": false,
-        "externalSharing": false
-      }
-    },
-    {
-      "id": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "ref": "PRJ-7065",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "teamId": "fccaac15-01aa-4290-af2e-7cdb3f3e67b1",
-      "ownerId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "name": "Executive launch dashboard",
-      "summary": "Executive launch dashboard tracks milestones, operational decisions, and accountable owners.",
-      "visibility": "organization",
-      "lifecycle": "active",
-      "health": "at_risk",
-      "budgetCents": 9189247,
-      "updatedAt": "2026-09-20T18:59:29.190Z",
-      "settings": {
-        "clientVisible": false,
-        "taskApprovalRequired": false,
-        "externalSharing": true
-      }
-    },
-    {
-      "id": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "ref": "PRJ-1587",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "teamId": "fd49a952-6cf0-4273-9de7-965e1ef81df6",
-      "ownerId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "ref": "PRJ-7854",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "teamId": "10528c8f-7774-4595-a0df-506103b3c8e2",
+      "ownerId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "name": "Partner portal pilot",
       "summary": "Partner portal pilot tracks milestones, operational decisions, and accountable owners.",
       "visibility": "team",
       "lifecycle": "active",
-      "health": "on_track",
-      "budgetCents": 2700826,
-      "updatedAt": "2026-09-17T22:59:29.190Z",
+      "health": "watch",
+      "budgetCents": 1334708,
+      "updatedAt": "2026-09-21T00:27:03.789Z",
       "settings": {
         "clientVisible": true,
-        "taskApprovalRequired": false,
-        "externalSharing": true
+        "taskApprovalRequired": true,
+        "externalSharing": false
       }
     },
     {
-      "id": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "ref": "PRJ-6898",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "teamId": "e1530f7c-bff7-4038-b132-8b73058ff4d1",
-      "ownerId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "ref": "PRJ-8808",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "teamId": "094f321a-ba3a-4d84-aa67-549147b7be82",
+      "ownerId": "95745fdc-ce3d-43da-9113-301186699c02",
       "name": "Cashflow controls refresh",
       "summary": "Cashflow controls refresh tracks milestones, operational decisions, and accountable owners.",
       "visibility": "private",
       "lifecycle": "active",
-      "health": "at_risk",
-      "budgetCents": 9423678,
-      "updatedAt": "2026-09-19T12:59:29.190Z",
+      "health": "on_track",
+      "budgetCents": 2012902,
+      "updatedAt": "2026-09-19T03:27:03.789Z",
       "settings": {
         "clientVisible": false,
         "taskApprovalRequired": true,
@@ -403,717 +403,703 @@
   ],
   "tasks": [
     {
-      "id": "a31f299e-fa15-4fe7-bd37-8b046b8f6c05",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "assigneeId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "title": "Confirm access matrix",
-      "status": "open",
-      "priority": "medium",
-      "dueAt": "2026-09-29T12:59:29.190Z",
-      "updatedAt": "2026-09-18T05:59:29.190Z"
-    },
-    {
-      "id": "52c4e514-949f-48c9-b570-06e0057384cd",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "assigneeId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
-      "title": "Review external dependencies",
-      "status": "in_progress",
-      "priority": "medium",
-      "dueAt": "2026-10-07T12:59:29.190Z",
-      "updatedAt": "2026-09-18T07:59:29.190Z"
-    },
-    {
-      "id": "5961cf08-f652-4482-b624-1d9f4fe3205d",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "assigneeId": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "title": "Publish customer-ready notes",
-      "status": "blocked",
-      "priority": "medium",
-      "dueAt": "2026-10-01T12:59:29.190Z",
-      "updatedAt": "2026-09-17T11:59:29.190Z"
-    },
-    {
-      "id": "40919bbe-ce0f-43e3-8bea-6ecd501be36e",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "assigneeId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
-      "title": "Confirm access matrix",
-      "status": "open",
-      "priority": "medium",
-      "dueAt": "2026-09-26T12:59:29.190Z",
-      "updatedAt": "2026-09-19T06:59:29.190Z"
-    },
-    {
-      "id": "a31a9569-b78b-41af-a7c8-6bf40d207a7a",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "assigneeId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "title": "Review external dependencies",
-      "status": "in_progress",
-      "priority": "low",
-      "dueAt": "2026-10-10T12:59:29.190Z",
-      "updatedAt": "2026-09-19T21:59:29.190Z"
-    },
-    {
-      "id": "0542285b-6f5a-49a4-9d70-fc2b3ebe87f2",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "assigneeId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "title": "Publish customer-ready notes",
-      "status": "blocked",
-      "priority": "high",
-      "dueAt": "2026-10-03T12:59:29.190Z",
-      "updatedAt": "2026-09-19T17:59:29.190Z"
-    },
-    {
-      "id": "f00b1db9-c055-4490-ae3a-6be96ec781ef",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "assigneeId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "02ae60c6-f01e-4e3e-a34b-dc884557fc69",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "assigneeId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "title": "Confirm access matrix",
       "status": "open",
       "priority": "high",
-      "dueAt": "2026-10-01T12:59:29.190Z",
-      "updatedAt": "2026-09-18T04:59:29.190Z"
+      "dueAt": "2026-10-10T15:27:03.789Z",
+      "updatedAt": "2026-09-18T16:27:03.789Z"
     },
     {
-      "id": "346e96c7-00ae-407f-9f9b-01814c77d03c",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "assigneeId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "938f3f70-7587-470d-8f9b-84aa53e6ffd9",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "assigneeId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
       "title": "Review external dependencies",
       "status": "in_progress",
       "priority": "medium",
-      "dueAt": "2026-10-06T12:59:29.190Z",
-      "updatedAt": "2026-09-18T19:59:29.190Z"
+      "dueAt": "2026-10-01T15:27:03.789Z",
+      "updatedAt": "2026-09-19T16:27:03.789Z"
     },
     {
-      "id": "99908c7b-be76-47f5-8b53-fa83c01ae61e",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "assigneeId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "title": "Publish customer-ready notes",
-      "status": "blocked",
-      "priority": "low",
-      "dueAt": "2026-09-27T12:59:29.190Z",
-      "updatedAt": "2026-09-21T00:59:29.190Z"
-    },
-    {
-      "id": "27c76d20-54b5-4579-a497-fb2c04ace36d",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "assigneeId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "title": "Confirm access matrix",
-      "status": "open",
-      "priority": "high",
-      "dueAt": "2026-10-05T12:59:29.190Z",
-      "updatedAt": "2026-09-19T11:59:29.190Z"
-    },
-    {
-      "id": "fc0a4c9e-abca-4f1b-90da-772a9f5cfecc",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "assigneeId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
-      "title": "Review external dependencies",
-      "status": "in_progress",
-      "priority": "high",
-      "dueAt": "2026-09-23T12:59:29.190Z",
-      "updatedAt": "2026-09-20T16:59:29.190Z"
-    },
-    {
-      "id": "25406bbd-2939-464f-a8b0-7c7ffebb27ab",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "assigneeId": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "title": "Publish customer-ready notes",
-      "status": "blocked",
-      "priority": "low",
-      "dueAt": "2026-09-29T12:59:29.190Z",
-      "updatedAt": "2026-09-18T07:59:29.190Z"
-    },
-    {
-      "id": "fce72299-fd51-4e5a-8b8f-c720b9a24395",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "assigneeId": "a488d681-610d-4059-acb5-2491269975be",
-      "title": "Confirm access matrix",
-      "status": "open",
-      "priority": "low",
-      "dueAt": "2026-09-24T12:59:29.190Z",
-      "updatedAt": "2026-09-20T15:59:29.190Z"
-    },
-    {
-      "id": "dbd6d286-405e-4bbd-a94a-d48a5812bb6e",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "assigneeId": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
-      "title": "Review external dependencies",
-      "status": "in_progress",
-      "priority": "high",
-      "dueAt": "2026-10-02T12:59:29.190Z",
-      "updatedAt": "2026-09-20T20:59:29.190Z"
-    },
-    {
-      "id": "fc808f31-6786-4859-8a27-f49d821746d5",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "assigneeId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "c4a35703-a8a0-4628-93c4-c270c7280961",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "assigneeId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "title": "Publish customer-ready notes",
       "status": "blocked",
       "priority": "medium",
-      "dueAt": "2026-10-02T12:59:29.190Z",
-      "updatedAt": "2026-09-20T06:59:29.190Z"
+      "dueAt": "2026-09-29T15:27:03.789Z",
+      "updatedAt": "2026-09-17T10:27:03.789Z"
     },
     {
-      "id": "4e25487d-c6e9-409a-82a2-f5fbc824b953",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "assigneeId": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
+      "id": "f44e9da1-a1f2-4a43-b556-effdcf3f97fd",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "assigneeId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "title": "Confirm access matrix",
       "status": "open",
       "priority": "low",
-      "dueAt": "2026-10-05T12:59:29.190Z",
-      "updatedAt": "2026-09-20T05:59:29.190Z"
+      "dueAt": "2026-10-07T15:27:03.789Z",
+      "updatedAt": "2026-09-19T00:27:03.789Z"
     },
     {
-      "id": "93967055-56a7-416f-b782-3604cef9c30e",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "assigneeId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "4f892e93-0920-4b24-a7dc-f2a7cbd691e0",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "assigneeId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
       "title": "Review external dependencies",
       "status": "in_progress",
       "priority": "medium",
-      "dueAt": "2026-09-30T12:59:29.190Z",
-      "updatedAt": "2026-09-17T13:59:29.190Z"
+      "dueAt": "2026-10-02T15:27:03.789Z",
+      "updatedAt": "2026-09-20T07:27:03.789Z"
     },
     {
-      "id": "9e8ed6fa-3cd7-4642-b714-e5b96997d086",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "assigneeId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "95ff7b23-96fd-4942-aa88-ff966b41432e",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "assigneeId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+      "title": "Publish customer-ready notes",
+      "status": "blocked",
+      "priority": "medium",
+      "dueAt": "2026-09-30T15:27:03.789Z",
+      "updatedAt": "2026-09-18T06:27:03.789Z"
+    },
+    {
+      "id": "4556d475-5c29-44de-a3a2-272ca2ca4e7f",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5b326bba-598b-481e-b928-edbb80aac143",
+      "assigneeId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+      "title": "Confirm access matrix",
+      "status": "open",
+      "priority": "medium",
+      "dueAt": "2026-10-02T15:27:03.789Z",
+      "updatedAt": "2026-09-19T22:27:03.789Z"
+    },
+    {
+      "id": "ebdeab01-c290-4e51-b375-d28000b0fc3f",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5b326bba-598b-481e-b928-edbb80aac143",
+      "assigneeId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+      "title": "Review external dependencies",
+      "status": "in_progress",
+      "priority": "high",
+      "dueAt": "2026-09-29T15:27:03.789Z",
+      "updatedAt": "2026-09-18T04:27:03.789Z"
+    },
+    {
+      "id": "405f9cb5-8049-4fcf-bf87-f6c44d9fc740",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5b326bba-598b-481e-b928-edbb80aac143",
+      "assigneeId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+      "title": "Publish customer-ready notes",
+      "status": "blocked",
+      "priority": "high",
+      "dueAt": "2026-09-27T15:27:03.789Z",
+      "updatedAt": "2026-09-20T11:27:03.789Z"
+    },
+    {
+      "id": "43f98633-7ce5-4c13-acc8-41dbeb1670c6",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "assigneeId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+      "title": "Confirm access matrix",
+      "status": "open",
+      "priority": "low",
+      "dueAt": "2026-10-10T15:27:03.789Z",
+      "updatedAt": "2026-09-18T19:27:03.789Z"
+    },
+    {
+      "id": "f1ebabcd-e9ec-4c95-889d-7c894a698166",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "assigneeId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+      "title": "Review external dependencies",
+      "status": "in_progress",
+      "priority": "high",
+      "dueAt": "2026-09-28T15:27:03.789Z",
+      "updatedAt": "2026-09-19T04:27:03.789Z"
+    },
+    {
+      "id": "1247aa36-4291-4461-afd1-99a67840f937",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "assigneeId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "title": "Publish customer-ready notes",
       "status": "blocked",
       "priority": "low",
-      "dueAt": "2026-09-29T12:59:29.190Z",
-      "updatedAt": "2026-09-19T22:59:29.190Z"
+      "dueAt": "2026-09-26T15:27:03.789Z",
+      "updatedAt": "2026-09-19T22:27:03.789Z"
     },
     {
-      "id": "4d1c4594-feba-480b-a602-3e4a4309807f",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "assigneeId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "477bb960-5e1c-4117-911b-2e73aac64f04",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "assigneeId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "title": "Confirm access matrix",
+      "status": "open",
+      "priority": "high",
+      "dueAt": "2026-10-10T15:27:03.789Z",
+      "updatedAt": "2026-09-19T08:27:03.789Z"
+    },
+    {
+      "id": "e7b033be-54da-4cf6-ba4a-48e141341ffe",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "assigneeId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
+      "title": "Review external dependencies",
+      "status": "in_progress",
+      "priority": "low",
+      "dueAt": "2026-10-02T15:27:03.789Z",
+      "updatedAt": "2026-09-18T12:27:03.789Z"
+    },
+    {
+      "id": "5942dbba-d30d-4e10-a6d1-2fa2352eace6",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "assigneeId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+      "title": "Publish customer-ready notes",
+      "status": "blocked",
+      "priority": "medium",
+      "dueAt": "2026-10-06T15:27:03.789Z",
+      "updatedAt": "2026-09-18T01:27:03.789Z"
+    },
+    {
+      "id": "accd932a-a5dd-497d-88c1-99cf23399643",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "assigneeId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "title": "Confirm access matrix",
+      "status": "open",
+      "priority": "low",
+      "dueAt": "2026-10-08T15:27:03.789Z",
+      "updatedAt": "2026-09-17T06:27:03.789Z"
+    },
+    {
+      "id": "1576fe86-23cb-400a-89ec-cb6ff16a2950",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "assigneeId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
+      "title": "Review external dependencies",
+      "status": "in_progress",
+      "priority": "high",
+      "dueAt": "2026-10-10T15:27:03.789Z",
+      "updatedAt": "2026-09-17T00:27:03.789Z"
+    },
+    {
+      "id": "0e09a400-fd65-4c4b-9d76-91327f0f3ac3",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "assigneeId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+      "title": "Publish customer-ready notes",
+      "status": "blocked",
+      "priority": "low",
+      "dueAt": "2026-10-09T15:27:03.789Z",
+      "updatedAt": "2026-09-17T08:27:03.789Z"
+    },
+    {
+      "id": "a64b1f6f-5d88-41b1-aa43-f78dfb12393e",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "assigneeId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "title": "Approve customer access exception",
       "status": "open",
       "priority": "high",
-      "dueAt": "2026-09-29T12:59:29.190Z",
-      "updatedAt": "2026-09-18T15:59:29.190Z"
+      "dueAt": "2026-09-26T15:27:03.789Z",
+      "updatedAt": "2026-09-18T02:27:03.789Z"
     }
   ],
   "comments": [
     {
-      "id": "e0e33458-791d-4b5d-a0aa-65f400389482",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "taskId": "a31f299e-fa15-4fe7-bd37-8b046b8f6c05",
-      "authorId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-21T07:59:29.191Z"
-    },
-    {
-      "id": "7d1b276a-4a0f-41cd-bba5-0c979be555fa",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "taskId": "52c4e514-949f-48c9-b570-06e0057384cd",
-      "authorId": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-19T11:59:29.191Z"
-    },
-    {
-      "id": "e267ff1c-1dbc-4580-ac6f-25edaaeccf8a",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "taskId": "5961cf08-f652-4482-b624-1d9f4fe3205d",
-      "authorId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
-      "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-20T00:59:29.191Z"
-    },
-    {
-      "id": "4d80dc92-9921-4c4d-9194-3c3311b6192c",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "taskId": "40919bbe-ce0f-43e3-8bea-6ecd501be36e",
-      "authorId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "id": "f7291593-6854-41fe-b354-55e1dac49758",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "taskId": "02ae60c6-f01e-4e3e-a34b-dc884557fc69",
+      "authorId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "body": "I updated the dependency notes after the customer sync.",
-      "createdAt": "2026-09-20T12:59:29.191Z"
+      "createdAt": "2026-09-19T01:27:03.790Z"
     },
     {
-      "id": "4ae69c16-1987-4750-a032-9e8284f1a983",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "taskId": "a31a9569-b78b-41af-a7c8-6bf40d207a7a",
-      "authorId": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-20T13:59:29.191Z"
-    },
-    {
-      "id": "f6bb7796-80f3-48f4-890a-d78f673fbb07",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "taskId": "0542285b-6f5a-49a4-9d70-fc2b3ebe87f2",
-      "authorId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
+      "id": "82b2a3bb-f370-4420-99e5-c7cd3a07a596",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "taskId": "938f3f70-7587-470d-8f9b-84aa53e6ffd9",
+      "authorId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "body": "I updated the dependency notes after the customer sync.",
-      "createdAt": "2026-09-20T13:59:29.191Z"
+      "createdAt": "2026-09-20T14:27:03.790Z"
     },
     {
-      "id": "ce4282e4-d5f3-434f-bb19-4b043c1fd0bd",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "taskId": "f00b1db9-c055-4490-ae3a-6be96ec781ef",
-      "authorId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "2599836c-1e9d-4974-9c12-988a5c481ca8",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "taskId": "c4a35703-a8a0-4628-93c4-c270c7280961",
+      "authorId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-18T15:59:29.191Z"
+      "createdAt": "2026-09-21T09:27:03.790Z"
     },
     {
-      "id": "4a69aa9b-b114-4c65-9ab5-3e30ad907b2f",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "taskId": "346e96c7-00ae-407f-9f9b-01814c77d03c",
-      "authorId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-21T04:59:29.191Z"
-    },
-    {
-      "id": "7646d1a9-fdba-4cb9-b69c-439a77ece685",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "aa495f60-e13f-4178-ad49-d9a624f92667",
-      "taskId": "99908c7b-be76-47f5-8b53-fa83c01ae61e",
-      "authorId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "e8b42db4-2db2-4997-9e2c-3d8bf040fc29",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "taskId": "f44e9da1-a1f2-4a43-b556-effdcf3f97fd",
+      "authorId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-21T01:59:29.191Z"
+      "createdAt": "2026-09-20T13:27:03.790Z"
     },
     {
-      "id": "600735d0-9f2d-495b-8c5a-d5a4be3c82c9",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "taskId": "27c76d20-54b5-4579-a497-fb2c04ace36d",
-      "authorId": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-20T01:59:29.191Z"
+      "id": "9bed5909-7ecb-4517-893d-2f6b35c782eb",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "taskId": "4f892e93-0920-4b24-a7dc-f2a7cbd691e0",
+      "authorId": "4da33fec-a245-45bf-992c-98197a04cff6",
+      "body": "I updated the dependency notes after the customer sync.",
+      "createdAt": "2026-09-19T19:27:03.790Z"
     },
     {
-      "id": "f2044f8c-a16e-400d-9b3b-1d274f5d2e22",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "taskId": "fc0a4c9e-abca-4f1b-90da-772a9f5cfecc",
-      "authorId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
-      "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-21T08:59:29.191Z"
+      "id": "1e46251a-7acb-4695-948d-43d93baa6a36",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "taskId": "95ff7b23-96fd-4942-aa88-ff966b41432e",
+      "authorId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+      "body": "I updated the dependency notes after the customer sync.",
+      "createdAt": "2026-09-20T18:27:03.790Z"
     },
     {
-      "id": "053e8b51-fdd7-48ff-bb8f-1fb7125bb4a1",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "taskId": "25406bbd-2939-464f-a8b0-7c7ffebb27ab",
-      "authorId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-20T02:59:29.191Z"
-    },
-    {
-      "id": "3e8d73d2-8270-46e2-8897-5280fe77cf5f",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "taskId": "fce72299-fd51-4e5a-8b8f-c720b9a24395",
-      "authorId": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
-      "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-19T09:59:29.191Z"
-    },
-    {
-      "id": "926625d0-6299-4404-b4e2-751f6f9ef457",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "taskId": "dbd6d286-405e-4bbd-a94a-d48a5812bb6e",
-      "authorId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-      "body": "Please keep this aligned with the launch timeline.",
-      "createdAt": "2026-09-21T05:59:29.191Z"
-    },
-    {
-      "id": "af544d7f-6263-437a-ac7c-f37df3141049",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "taskId": "fc808f31-6786-4859-8a27-f49d821746d5",
-      "authorId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "5625c372-5169-4efe-89d6-1c9ae46534b7",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5b326bba-598b-481e-b928-edbb80aac143",
+      "taskId": "4556d475-5c29-44de-a3a2-272ca2ca4e7f",
+      "authorId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "body": "The latest CSV import passed validation in the sandbox.",
-      "createdAt": "2026-09-20T11:59:29.191Z"
+      "createdAt": "2026-09-20T21:27:03.790Z"
     },
     {
-      "id": "82cfd83f-3e75-492c-80f1-f628c906c578",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "taskId": "4e25487d-c6e9-409a-82a2-f5fbc824b953",
-      "authorId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-      "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-20T17:59:29.191Z"
+      "id": "d2ff4a0f-845c-4783-82f6-01ead64a9ad9",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5b326bba-598b-481e-b928-edbb80aac143",
+      "taskId": "ebdeab01-c290-4e51-b375-d28000b0fc3f",
+      "authorId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
+      "body": "The latest CSV import passed validation in the sandbox.",
+      "createdAt": "2026-09-18T16:27:03.790Z"
     },
     {
-      "id": "97165678-86aa-4a63-bb38-335c5d39bd41",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "taskId": "93967055-56a7-416f-b782-3604cef9c30e",
-      "authorId": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
+      "id": "1e4830b4-e545-45a4-bc9c-7b02bbe6c1a0",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5b326bba-598b-481e-b928-edbb80aac143",
+      "taskId": "405f9cb5-8049-4fcf-bf87-f6c44d9fc740",
+      "authorId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "body": "I updated the dependency notes after the customer sync.",
-      "createdAt": "2026-09-19T12:59:29.191Z"
+      "createdAt": "2026-09-20T23:27:03.790Z"
     },
     {
-      "id": "64ee7bc9-a4ed-4410-bc7f-c22cefcc0aed",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "taskId": "9e8ed6fa-3cd7-4642-b714-e5b96997d086",
-      "authorId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-      "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-20T09:59:29.191Z"
+      "id": "5971aebd-3f58-40a5-90e7-2391a602f1e7",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "taskId": "43f98633-7ce5-4c13-acc8-41dbeb1670c6",
+      "authorId": "4da33fec-a245-45bf-992c-98197a04cff6",
+      "body": "Please keep this aligned with the launch timeline.",
+      "createdAt": "2026-09-21T11:27:03.790Z"
     },
     {
-      "id": "8aa2efe7-c990-4968-b688-95fe1e67db5f",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "taskId": "4d1c4594-feba-480b-a602-3e4a4309807f",
-      "authorId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "c98713f1-ca34-46bb-b6e1-d785a901706d",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "taskId": "f1ebabcd-e9ec-4c95-889d-7c894a698166",
+      "authorId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+      "body": "The latest CSV import passed validation in the sandbox.",
+      "createdAt": "2026-09-18T23:27:03.790Z"
+    },
+    {
+      "id": "9914826c-e118-462f-ba48-d0c904a6f4f8",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "taskId": "1247aa36-4291-4461-afd1-99a67840f937",
+      "authorId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "body": "Waiting on a confirmation from finance before closing this out.",
-      "createdAt": "2026-09-20T03:59:29.191Z"
+      "createdAt": "2026-09-20T13:27:03.790Z"
+    },
+    {
+      "id": "553ac078-0d53-40c5-a909-edd8ef993b2a",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "taskId": "477bb960-5e1c-4117-911b-2e73aac64f04",
+      "authorId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+      "body": "The latest CSV import passed validation in the sandbox.",
+      "createdAt": "2026-09-20T16:27:03.790Z"
+    },
+    {
+      "id": "ab9b915a-6564-4455-92ca-9a5ccb3fbbc5",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "taskId": "e7b033be-54da-4cf6-ba4a-48e141341ffe",
+      "authorId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "body": "The latest CSV import passed validation in the sandbox.",
+      "createdAt": "2026-09-19T12:27:03.790Z"
+    },
+    {
+      "id": "ed473c7b-8223-49f9-b772-7eec6c0191af",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "taskId": "5942dbba-d30d-4e10-a6d1-2fa2352eace6",
+      "authorId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
+      "body": "Please keep this aligned with the launch timeline.",
+      "createdAt": "2026-09-21T06:27:03.790Z"
+    },
+    {
+      "id": "87086db4-1256-42a9-8681-aaa589bfe177",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "taskId": "accd932a-a5dd-497d-88c1-99cf23399643",
+      "authorId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "body": "Waiting on a confirmation from finance before closing this out.",
+      "createdAt": "2026-09-21T09:27:03.790Z"
+    },
+    {
+      "id": "e6570736-b6a9-431e-878c-d51a37ddbd3f",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "taskId": "1576fe86-23cb-400a-89ec-cb6ff16a2950",
+      "authorId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+      "body": "The latest CSV import passed validation in the sandbox.",
+      "createdAt": "2026-09-21T07:27:03.790Z"
+    },
+    {
+      "id": "cb09c20d-84d7-467e-958c-1af5cc3ea380",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "taskId": "0e09a400-fd65-4c4b-9d76-91327f0f3ac3",
+      "authorId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "body": "I updated the dependency notes after the customer sync.",
+      "createdAt": "2026-09-19T04:27:03.790Z"
+    },
+    {
+      "id": "521c697b-a0de-4ab7-a4cc-87e21f0a97da",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "taskId": "a64b1f6f-5d88-41b1-aa43-f78dfb12393e",
+      "authorId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
+      "body": "I updated the dependency notes after the customer sync.",
+      "createdAt": "2026-09-18T22:27:03.790Z"
     }
   ],
   "documents": [
     {
-      "id": "f797c485-8c9a-42f3-b353-fd3ab9429261",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "ownerId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "0b22be97-bcb9-4323-8582-c24ccc39e613",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "ownerId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "title": "Launch risk register",
       "visibility": "private",
       "lifecycle": "active",
       "classification": "internal",
-      "body": "Launch risk register\n\nObjective\nAcme onboarding command center tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Review the integration settings before the next rollout.\n- Generated from the current workspace planning cycle.",
-      "updatedAt": "2026-09-17T14:59:29.190Z"
+      "body": "Launch risk register\n\nObjective\nAcme onboarding command center tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Map each dependency to a named owner.\n- Generated from the current workspace planning cycle.",
+      "updatedAt": "2026-09-21T05:27:03.789Z"
     },
     {
-      "id": "f21d4a5d-7de9-4a44-b68c-60ce59fb41d6",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "ownerId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
+      "id": "0abf75c0-7917-4e4c-b012-45e99550f687",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "ownerId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "title": "Implementation checklist",
       "visibility": "project",
       "lifecycle": "active",
       "classification": "workspace",
-      "body": "Implementation checklist\n\nObjective\nAcme onboarding command center tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Keep finance-only fields out of customer-facing exports.\n- Generated from the current workspace planning cycle.",
-      "updatedAt": "2026-09-19T11:59:29.190Z"
+      "body": "Implementation checklist\n\nObjective\nAcme onboarding command center tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Map each dependency to a named owner.\n- Generated from the current workspace planning cycle.",
+      "updatedAt": "2026-09-21T03:27:03.789Z"
     },
     {
-      "id": "01065959-f3d4-4c7b-95f2-b1fb972a0a00",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "ownerId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "419ddcac-bf5d-420a-9fea-dc3ea6ddf018",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "ownerId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "title": "Receivables escalation plan",
       "visibility": "private",
       "lifecycle": "active",
       "classification": "internal",
-      "body": "Receivables escalation plan\n\nObjective\nQ4 receivables reconciliation tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Keep finance-only fields out of customer-facing exports.\n- Generated from the current workspace planning cycle.",
-      "updatedAt": "2026-09-17T13:59:29.190Z"
+      "body": "Receivables escalation plan\n\nObjective\nQ4 receivables reconciliation tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Review the integration settings before the next rollout.\n- Generated from the current workspace planning cycle.",
+      "updatedAt": "2026-09-21T14:27:03.789Z"
     },
     {
-      "id": "ca75ba19-b133-4255-98ef-21104a863eb8",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "51ae391a-5961-4e51-8f71-94593dd2b3a7",
-      "ownerId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "id": "22fd3d5a-94c0-4b52-899d-9e49b4a829aa",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "5e8ccb54-db3f-44fd-a536-4647afd53da4",
+      "ownerId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "title": "Operating review summary",
       "visibility": "project",
       "lifecycle": "active",
       "classification": "workspace",
-      "body": "Operating review summary\n\nObjective\nExecutive launch dashboard tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Map each dependency to a named owner.\n- Generated from the current workspace planning cycle.",
-      "updatedAt": "2026-09-20T10:59:29.190Z"
+      "body": "Operating review summary\n\nObjective\nExecutive launch dashboard tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Review the integration settings before the next rollout.\n- Generated from the current workspace planning cycle.",
+      "updatedAt": "2026-09-19T09:27:03.789Z"
     },
     {
-      "id": "3c6e1e3b-32b3-430e-9bda-9e09ea46db06",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "ownerId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "f9382aa1-95b9-4abd-89bc-bb812ef22299",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "ownerId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "title": "Partner requirements brief",
       "visibility": "project",
       "lifecycle": "active",
       "classification": "workspace",
       "body": "Partner requirements brief\n\nObjective\nPartner portal pilot tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Keep finance-only fields out of customer-facing exports.\n- Generated from the current workspace planning cycle.",
-      "updatedAt": "2026-09-17T14:59:29.190Z"
+      "updatedAt": "2026-09-21T10:27:03.789Z"
     },
     {
-      "id": "68f23715-25ed-4f60-9294-b000a49e6e4a",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "ownerId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "c0cc20e3-47e3-445e-b32d-6ced2116d2c3",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "ownerId": "95745fdc-ce3d-43da-9113-301186699c02",
       "title": "Billing controls worksheet",
       "visibility": "private",
       "lifecycle": "active",
       "classification": "internal",
-      "body": "Billing controls worksheet\n\nObjective\nCashflow controls refresh tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Map each dependency to a named owner.\n- Generated from the current workspace planning cycle.",
-      "updatedAt": "2026-09-20T22:59:29.190Z"
+      "body": "Billing controls worksheet\n\nObjective\nCashflow controls refresh tracks milestones, operational decisions, and accountable owners.\n\nRecent notes\n- Review the integration settings before the next rollout.\n- Generated from the current workspace planning cycle.",
+      "updatedAt": "2026-09-19T04:27:03.789Z"
     }
   ],
   "files": [
     {
-      "id": "2405374e-02aa-45b9-bfff-ecaadf91a5ed",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "ownerId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "8607b59f-1608-4ec8-88bd-6c26a68b5e2f",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "ownerId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "filename": "launch-constraints.xlsx",
       "visibility": "private",
       "lifecycle": "active",
-      "storageKey": "bluebird-logistics/prj-5201/070b5832-a138-4f7f-b511-fc79b37a7fcd-launch-constraints.xlsx",
-      "size": 3458415,
+      "storageKey": "lumaforge-studio/prj-5991/5b2f4652-b8c7-43f3-a622-50570a0146c8-launch-constraints.xlsx",
+      "size": 2587256,
       "contentType": "application/pdf",
-      "uploadedAt": "2026-09-19T09:59:29.191Z"
+      "uploadedAt": "2026-09-18T12:27:03.789Z"
     },
     {
-      "id": "9e9fe474-1493-431f-99b0-358e2e5f5bac",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
-      "ownerId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
+      "id": "f7cc9220-68f8-4f56-9277-8eea7573fa1b",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
+      "ownerId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "filename": "vendor-contact-list.csv",
       "visibility": "project",
       "lifecycle": "active",
-      "storageKey": "bluebird-logistics/prj-5201/570b71bc-20cc-4ef8-870d-af740dbccf9e-vendor-contact-list.csv",
-      "size": 3641642,
+      "storageKey": "lumaforge-studio/prj-5991/ddae657e-417c-4991-8482-e22b03355279-vendor-contact-list.csv",
+      "size": 1352277,
       "contentType": "text/csv",
-      "uploadedAt": "2026-09-14T22:59:29.191Z"
+      "uploadedAt": "2026-09-16T22:27:03.789Z"
     },
     {
-      "id": "d906c463-24da-4537-ac70-d6f195fae048",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
-      "ownerId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "a1640359-2aa0-4b90-8b13-fcda4c0ba904",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
+      "ownerId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "filename": "aging-report-september.pdf",
       "visibility": "private",
       "lifecycle": "active",
-      "storageKey": "bluebird-logistics/prj-5945/d8838b9f-1991-4839-af5c-ffbe8eb6c545-aging-report-september.pdf",
-      "size": 3601649,
+      "storageKey": "lumaforge-studio/prj-5874/aaa32fd7-065a-49ed-8d10-132b7db6d158-aging-report-september.pdf",
+      "size": 2995831,
       "contentType": "application/pdf",
-      "uploadedAt": "2026-09-20T05:59:29.191Z"
+      "uploadedAt": "2026-09-18T08:27:03.789Z"
     },
     {
-      "id": "53d04a88-1736-4d3e-8e35-29b8cb18f7ee",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
-      "ownerId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "6dc524bb-3c53-440e-95a3-8418701f6fe0",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
+      "ownerId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "filename": "partner-import-template.csv",
       "visibility": "project",
       "lifecycle": "active",
-      "storageKey": "keystone-analytics/prj-1587/65182e0a-4e07-4afc-95ed-b3ee84896687-partner-import-template.csv",
-      "size": 2391857,
+      "storageKey": "aster-retail-group/prj-7854/133587bf-4aaa-45e4-9751-b8f82695aa86-partner-import-template.csv",
+      "size": 4191829,
       "contentType": "text/csv",
-      "uploadedAt": "2026-09-18T04:59:29.191Z"
+      "uploadedAt": "2026-09-19T23:27:03.789Z"
     },
     {
-      "id": "7d996ab0-4193-4d8d-b8dd-0cb836c813ec",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "26f208aa-a74b-4cc1-a853-b12bdb873fa7",
-      "ownerId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "707754ca-5a38-4c3e-8ee3-f308fba50e09",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "92b532a2-f9df-49c1-ae05-8e4c56bfed41",
+      "ownerId": "95745fdc-ce3d-43da-9113-301186699c02",
       "filename": "bank-feed-sample.json",
       "visibility": "private",
       "lifecycle": "active",
-      "storageKey": "keystone-analytics/prj-6898/62184cef-7799-4caf-a51e-80f4a898b626-bank-feed-sample.json",
-      "size": 1103849,
+      "storageKey": "aster-retail-group/prj-8808/d6334321-bc78-4076-887d-d319d08f93b7-bank-feed-sample.json",
+      "size": 3206392,
       "contentType": "application/json",
-      "uploadedAt": "2026-09-18T14:59:29.191Z"
+      "uploadedAt": "2026-09-17T16:27:03.789Z"
     }
   ],
   "customers": [
     {
-      "id": "b4bc8b98-77ac-4538-b95f-1844ff96f34c",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "ownerId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "9a37be39-7129-41be-a989-591f09376636",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "ownerId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "name": "Acme Manufacturing",
       "domain": "acme-manufacturing.example",
-      "health": "red",
-      "arrCents": 2172056,
-      "updatedAt": "2026-09-19T01:59:29.191Z"
+      "health": "yellow",
+      "arrCents": 5700218,
+      "updatedAt": "2026-09-21T02:27:03.790Z"
     },
     {
-      "id": "caecd585-1ab2-44d1-9284-e5fb241da2d6",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "ownerId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "6c5e0461-3211-47a8-a9a9-996d15d958d1",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "ownerId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "name": "Riverline Foods",
       "domain": "riverline-foods.example",
       "health": "green",
-      "arrCents": 5846161,
-      "updatedAt": "2026-09-19T20:59:29.191Z"
+      "arrCents": 9440923,
+      "updatedAt": "2026-09-21T00:27:03.790Z"
     },
     {
-      "id": "492656c3-1d98-48df-954f-b3ed9992f091",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "ownerId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "04ad3e31-6b5c-4215-baf9-dd3778b1a1ef",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "ownerId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "name": "Solace Energy",
       "domain": "solace-energy.example",
       "health": "green",
-      "arrCents": 12286193,
-      "updatedAt": "2026-09-18T09:59:29.191Z"
+      "arrCents": 6096295,
+      "updatedAt": "2026-09-20T14:27:03.790Z"
     },
     {
-      "id": "8aa492bf-ad74-4dda-afa5-da10fdcddb7e",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "ownerId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "ae0eb05f-bb71-47cc-b3a5-ff6971f8c242",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "ownerId": "95745fdc-ce3d-43da-9113-301186699c02",
       "name": "Meadow Robotics",
       "domain": "meadow-robotics.example",
-      "health": "green",
-      "arrCents": 11829657,
-      "updatedAt": "2026-09-21T11:59:29.191Z"
+      "health": "yellow",
+      "arrCents": 15259575,
+      "updatedAt": "2026-09-20T18:27:03.790Z"
     }
   ],
   "invoices": [
     {
-      "id": "e8395078-01d5-491e-9220-7fb09d42d10b",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "customerId": "b4bc8b98-77ac-4538-b95f-1844ff96f34c",
-      "number": "INV-71585",
+      "id": "425209e7-364a-4a4b-a7c2-0890e541b366",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "customerId": "9a37be39-7129-41be-a989-591f09376636",
+      "number": "INV-52674",
       "amountCents": 1845000,
       "currency": "USD",
       "status": "sent",
-      "dueAt": "2026-10-12T12:59:29.191Z",
+      "dueAt": "2026-10-25T15:27:03.790Z",
       "memo": "Professional services and platform usage",
-      "updatedAt": "2026-09-20T20:59:29.191Z"
+      "updatedAt": "2026-09-18T21:27:03.790Z"
     },
     {
-      "id": "4786dafa-49a6-4ba2-b867-306ee9511cdf",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "customerId": "caecd585-1ab2-44d1-9284-e5fb241da2d6",
-      "number": "INV-20034",
+      "id": "a0b7e984-6037-4fd3-8b85-d019f1db4f14",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "customerId": "6c5e0461-3211-47a8-a9a9-996d15d958d1",
+      "number": "INV-60273",
       "amountCents": 721000,
       "currency": "USD",
       "status": "draft",
-      "dueAt": "2026-10-27T12:59:29.191Z",
+      "dueAt": "2026-09-29T15:27:03.790Z",
       "memo": "Professional services and platform usage",
-      "updatedAt": "2026-09-18T11:59:29.191Z"
+      "updatedAt": "2026-09-19T22:27:03.790Z"
     },
     {
-      "id": "47caffb9-035e-48e9-ac68-6ff56a96c867",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "customerId": "492656c3-1d98-48df-954f-b3ed9992f091",
-      "number": "INV-10162",
+      "id": "5e39a149-750c-497f-9b07-cb2d1a059be0",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "customerId": "04ad3e31-6b5c-4215-baf9-dd3778b1a1ef",
+      "number": "INV-12873",
       "amountCents": 420000,
       "currency": "USD",
       "status": "sent",
-      "dueAt": "2026-10-15T12:59:29.191Z",
+      "dueAt": "2026-10-21T15:27:03.790Z",
       "memo": "Professional services and platform usage",
-      "updatedAt": "2026-09-21T05:59:29.191Z"
+      "updatedAt": "2026-09-20T01:27:03.790Z"
     },
     {
-      "id": "92f599a1-a3e5-4dd3-9747-ed23015ac398",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "customerId": "8aa492bf-ad74-4dda-afa5-da10fdcddb7e",
-      "number": "INV-42246",
+      "id": "cfe5770f-d241-4ed1-a765-17b38b67db18",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "customerId": "ae0eb05f-bb71-47cc-b3a5-ff6971f8c242",
+      "number": "INV-24531",
       "amountCents": 265000,
       "currency": "USD",
       "status": "overdue",
-      "dueAt": "2026-10-05T12:59:29.191Z",
+      "dueAt": "2026-11-03T15:27:03.790Z",
       "memo": "Professional services and platform usage",
-      "updatedAt": "2026-09-21T04:59:29.191Z"
+      "updatedAt": "2026-09-21T14:27:03.790Z"
     }
   ],
   "payments": [
     {
-      "id": "cbdafc0f-f196-448c-b530-b4b368ec10d0",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "invoiceId": "e8395078-01d5-491e-9220-7fb09d42d10b",
+      "id": "5f9897f8-34b3-4321-9d2c-3e18621fefef",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "invoiceId": "425209e7-364a-4a4b-a7c2-0890e541b366",
       "amountCents": 925000,
       "status": "partial",
-      "processorRef": "pay_NC8_TuvwRyBY-A",
-      "postedAt": "2026-09-16T18:59:29.191Z"
+      "processorRef": "pay_T7CqIoENAX7jzw",
+      "postedAt": "2026-09-20T18:27:03.791Z"
     },
     {
-      "id": "6096327b-51e0-4a7a-ae7b-200ad1788b62",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "invoiceId": "47caffb9-035e-48e9-ac68-6ff56a96c867",
+      "id": "42dcae29-6573-44f7-9091-d365b5690bb5",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "invoiceId": "5e39a149-750c-497f-9b07-cb2d1a059be0",
       "amountCents": 420000,
       "status": "posted",
-      "processorRef": "pay_9Fv4LPhMPdauZg",
-      "postedAt": "2026-09-16T15:59:29.191Z"
+      "processorRef": "pay_hpEpCBNZyU4BDQ",
+      "postedAt": "2026-09-20T14:27:03.791Z"
     }
   ],
   "reports": [
     {
-      "id": "c8ba59d0-985d-4a2f-9da8-edcded325469",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "d4fac3e8-c74f-43ae-9f82-853c4c5bd761",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "title": "Customer health trend",
       "category": "analytics",
       "requiredPlan": "Business",
-      "rows": 1144,
+      "rows": 7227,
       "summary": "Customer health trend combines activity, billing, and project delivery signals.",
-      "updatedAt": "2026-09-19T19:59:29.191Z"
+      "updatedAt": "2026-09-20T11:27:03.791Z"
     },
     {
-      "id": "aed8574d-1b3c-4a5a-8b3e-24eab7109c39",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "00f2c9db-13e4-4449-b2af-254936e73ca3",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "title": "Utilization by delivery lane",
       "category": "operations",
       "requiredPlan": "Pro",
-      "rows": 6622,
+      "rows": 6743,
       "summary": "Utilization by delivery lane combines activity, billing, and project delivery signals.",
-      "updatedAt": "2026-09-20T01:59:29.191Z"
+      "updatedAt": "2026-09-19T20:27:03.791Z"
     },
     {
-      "id": "ec2ec8c9-a6dd-4716-ab80-b5d24102589f",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "c45427f9-6796-4cb1-98e8-3571beb6d1ce",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "title": "Expansion forecast",
       "category": "analytics",
       "requiredPlan": "Business",
-      "rows": 1186,
+      "rows": 5696,
       "summary": "Expansion forecast combines activity, billing, and project delivery signals.",
-      "updatedAt": "2026-09-20T11:59:29.191Z"
+      "updatedAt": "2026-09-20T19:27:03.791Z"
     },
     {
-      "id": "c60caa88-f084-42c6-8be3-fc1b873c7e96",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "d8fb8e32-84fa-434f-8251-9b74989a3e87",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "title": "Collections variance",
       "category": "finance",
       "requiredPlan": "Pro",
-      "rows": 6009,
+      "rows": 6167,
       "summary": "Collections variance combines activity, billing, and project delivery signals.",
-      "updatedAt": "2026-09-20T03:59:29.191Z"
+      "updatedAt": "2026-09-20T10:27:03.791Z"
     }
   ],
   "integrations": [
     {
-      "id": "42387ad0-5cbf-4297-ba44-f3c73c3ba04e",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "4785eaca-a162-4023-86f8-c9e2cac97f3a",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "provider": "Slack",
-      "ownerId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "ownerId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "enabled": true,
       "status": "healthy",
       "config": {
-        "syncCustomers": true,
-        "syncInvoices": false,
+        "syncCustomers": false,
+        "syncInvoices": true,
         "defaultChannel": "#launch-ops"
       },
-      "updatedAt": "2026-09-18T05:59:29.191Z"
+      "updatedAt": "2026-09-20T17:27:03.791Z"
     },
     {
-      "id": "281f4abb-7774-481a-aac2-6131e671ef4c",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "e388cd77-e18d-43ae-a10d-f65474c3429f",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "provider": "Salesforce",
-      "ownerId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "enabled": true,
-      "status": "degraded",
-      "config": {
-        "syncCustomers": true,
-        "syncInvoices": false,
-        "defaultChannel": null
-      },
-      "updatedAt": "2026-09-17T19:59:29.191Z"
-    },
-    {
-      "id": "7e7bbefe-919a-4786-bc48-b0522b472ebd",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "provider": "HubSpot",
-      "ownerId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "ownerId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "enabled": true,
       "status": "degraded",
       "config": {
@@ -1121,358 +1107,372 @@
         "syncInvoices": true,
         "defaultChannel": null
       },
-      "updatedAt": "2026-09-18T19:59:29.191Z"
+      "updatedAt": "2026-09-21T03:27:03.791Z"
+    },
+    {
+      "id": "faa7a988-4597-4326-820b-fa884bc06939",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "provider": "HubSpot",
+      "ownerId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "enabled": true,
+      "status": "healthy",
+      "config": {
+        "syncCustomers": false,
+        "syncInvoices": false,
+        "defaultChannel": null
+      },
+      "updatedAt": "2026-09-20T17:27:03.791Z"
     }
   ],
   "webhooks": [
     {
-      "id": "400718ed-8c4c-436d-bfa7-6a41c138ffca",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "integrationId": "42387ad0-5cbf-4297-ba44-f3c73c3ba04e",
-      "createdBy": "a39e9909-26fe-4720-bf90-530fad8feea1",
-      "url": "https://hooks.bluebird-logistics.example/A_8rkuah",
+      "id": "88d3d39a-3ce8-4ad5-b53b-870f086c60f2",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "integrationId": "4785eaca-a162-4023-86f8-c9e2cac97f3a",
+      "createdBy": "4da33fec-a245-45bf-992c-98197a04cff6",
+      "url": "https://hooks.lumaforge-studio.example/r6OoUSb6",
+      "events": [
+        "task.completed",
+        "customer.created"
+      ],
+      "enabled": true,
+      "secretLast4": "t26e",
+      "createdAt": "2026-09-15T15:27:03.791Z"
+    },
+    {
+      "id": "57d3bc92-ba8f-4a97-b95e-eb1506d7eb8c",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "integrationId": "e388cd77-e18d-43ae-a10d-f65474c3429f",
+      "createdBy": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+      "url": "https://hooks.lumaforge-studio.example/CI8ynmxG",
+      "events": [
+        "task.completed",
+        "customer.created"
+      ],
+      "enabled": true,
+      "secretLast4": "UNhT",
+      "createdAt": "2026-06-25T15:27:03.791Z"
+    },
+    {
+      "id": "91a2d12a-1d03-4e2f-a7e9-7b9e67c841f1",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "integrationId": "faa7a988-4597-4326-820b-fa884bc06939",
+      "createdBy": "95745fdc-ce3d-43da-9113-301186699c02",
+      "url": "https://hooks.aster-retail-group.example/jvA0MNNG",
       "events": [
         "invoice.paid",
         "customer.created"
       ],
       "enabled": true,
-      "secretLast4": "5AD2",
-      "createdAt": "2026-06-23T12:59:29.191Z"
-    },
-    {
-      "id": "ad1ba228-4530-4abf-a93b-50562748ad21",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "integrationId": "281f4abb-7774-481a-aac2-6131e671ef4c",
-      "createdBy": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "url": "https://hooks.bluebird-logistics.example/pYotLQpX",
-      "events": [
-        "invoice.paid",
-        "project.updated"
-      ],
-      "enabled": true,
-      "secretLast4": "AYLf",
-      "createdAt": "2026-08-19T12:59:29.191Z"
-    },
-    {
-      "id": "e14ba71d-953f-44a6-9f44-f2591002a1e6",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "integrationId": "7e7bbefe-919a-4786-bc48-b0522b472ebd",
-      "createdBy": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-      "url": "https://hooks.keystone-analytics.example/sZjaYEjd",
-      "events": [
-        "customer.created",
-        "task.completed"
-      ],
-      "enabled": true,
-      "secretLast4": "PSO0",
-      "createdAt": "2026-08-26T12:59:29.191Z"
+      "secretLast4": "MOHc",
+      "createdAt": "2026-07-13T15:27:03.791Z"
     }
   ],
   "apiKeys": [
     {
-      "id": "e5c1c26a-35e9-449a-8ea4-4eeb18632a59",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "ownerId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
+      "id": "93fea319-bcca-4242-b5ef-6ee82c1e30c9",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "ownerId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "name": "Local project reader",
-      "token": "nx_nQQSt9tAtwHp-iCr9HQ6VfY1Q9i9Q8p-",
-      "last4": "Q8p-",
+      "token": "nx_flm-fVH3jKM0q7tAhLSI7RjRZuS-k8hl",
+      "last4": "k8hl",
       "scopes": [
         "read:projects"
       ],
       "status": "active",
-      "createdAt": "2026-07-03T12:59:29.191Z",
-      "lastUsedAt": "2026-09-20T09:59:29.191Z"
+      "createdAt": "2026-09-04T15:27:03.791Z",
+      "lastUsedAt": "2026-09-20T15:27:03.791Z"
     },
     {
-      "id": "bcde0cd3-bbf0-4c14-bc85-ff740b6b0ddc",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "ownerId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "c8113a08-a805-444e-b11e-d98f6ab3488e",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "ownerId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "name": "Operations automation",
-      "token": "nx_8nn023oI3C84c1wbnProflJjR34Tqidb",
-      "last4": "qidb",
+      "token": "nx_Leol68ZBgsklGNBuXoruId2WSrLh_XIo",
+      "last4": "_XIo",
       "scopes": [
         "read:projects",
         "write:projects",
         "read:billing"
       ],
       "status": "active",
-      "createdAt": "2026-08-20T12:59:29.192Z",
-      "lastUsedAt": "2026-09-20T14:59:29.192Z"
+      "createdAt": "2026-09-16T15:27:03.791Z",
+      "lastUsedAt": null
     },
     {
-      "id": "cca2b8dd-8637-466f-bd4d-7605864efc1d",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "ownerId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "3e1ca909-02c9-4dec-95f5-29453573c764",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "ownerId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "name": "Partner sync read key",
-      "token": "nx_Sg1B9h-omLm5uSC9KEHtYccLR2rEfUwp",
-      "last4": "fUwp",
+      "token": "nx_NGncqU_oMOnq1bt8hs9FSG6ekmz5fnIv",
+      "last4": "fnIv",
       "scopes": [
         "read:projects"
       ],
       "status": "active",
-      "createdAt": "2026-09-11T12:59:29.192Z",
-      "lastUsedAt": null
+      "createdAt": "2026-09-02T15:27:03.791Z",
+      "lastUsedAt": "2026-09-21T02:27:03.791Z"
     },
     {
-      "id": "cdf39517-544e-4cc6-a0ac-b29f05705d35",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "ownerId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "81c96e7e-3e54-4db5-96fe-2788092f3cdf",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "ownerId": "95745fdc-ce3d-43da-9113-301186699c02",
       "name": "Billing service key",
-      "token": "nx_SZ9XFrAU0xNuQawaQBOc7eMYJJp3smDf",
-      "last4": "smDf",
+      "token": "nx_-HsSFYPt-ga3IU1DDfqqq5BZ0rDgdeXE",
+      "last4": "deXE",
       "scopes": [
         "read:projects",
         "write:projects"
       ],
       "status": "active",
-      "createdAt": "2026-09-09T12:59:29.192Z",
-      "lastUsedAt": "2026-09-21T08:59:29.192Z"
+      "createdAt": "2026-09-02T15:27:03.791Z",
+      "lastUsedAt": null
     }
   ],
   "supportTickets": [
     {
-      "id": "84b13e15-2f07-46fa-852b-24cdcf431276",
-      "ref": "SUP-147493",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "requesterId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
+      "id": "417000aa-1f79-456f-84e8-53b6f83d722c",
+      "ref": "SUP-281348",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "requesterId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "subject": "Cannot attach CSV to rollout task",
-      "status": "open",
-      "priority": "high",
+      "status": "triaged",
+      "priority": "normal",
       "body": "Support conversation with reproduction details and account-specific diagnostics.",
-      "updatedAt": "2026-09-18T08:59:29.192Z"
+      "updatedAt": "2026-09-20T07:27:03.792Z"
     },
     {
-      "id": "818f6095-5c35-496d-aa1d-d6bd9294015e",
-      "ref": "SUP-753594",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "requesterId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
+      "id": "48ec15ea-c0e6-4a86-a547-1cc7681c962f",
+      "ref": "SUP-568458",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "requesterId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
       "subject": "Need invoice export for finance review",
       "status": "open",
       "priority": "high",
       "body": "Support conversation with reproduction details and account-specific diagnostics.",
-      "updatedAt": "2026-09-19T06:59:29.192Z"
+      "updatedAt": "2026-09-20T15:27:03.792Z"
     },
     {
-      "id": "8ee77032-6d5f-4c10-98e3-e6f10ff57904",
-      "ref": "SUP-472819",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "requesterId": "a488d681-610d-4059-acb5-2491269975be",
+      "id": "35334e42-1bf9-4643-8bf6-55e176a0b496",
+      "ref": "SUP-476870",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "requesterId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
       "subject": "Webhook delivery retries are delayed",
       "status": "triaged",
-      "priority": "high",
+      "priority": "normal",
       "body": "Support conversation with reproduction details and account-specific diagnostics.",
-      "updatedAt": "2026-09-19T05:59:29.192Z"
+      "updatedAt": "2026-09-19T13:27:03.792Z"
     }
   ],
   "invitations": [
     {
-      "id": "2f52de45-3ac2-4e7c-8935-81751f5416a9",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "invitedBy": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "id": "a2dd1c66-7505-4ae5-8c87-8316699019a8",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "invitedBy": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "email": "procurement-reviewer@example.test",
       "role": "viewer",
       "status": "pending",
-      "token": "bY3FmJ65oQHthYI3vWC2-RX8",
-      "expiresAt": "2026-09-24T12:59:29.192Z",
-      "createdAt": "2026-09-20T17:59:29.192Z"
+      "token": "H82EJBBRe5FuF93bp-UzNZvm",
+      "expiresAt": "2026-10-01T15:27:03.792Z",
+      "createdAt": "2026-09-21T03:27:03.792Z"
     },
     {
-      "id": "e5a7e071-ed9b-4031-9664-06cda438baa6",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "invitedBy": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
+      "id": "948e44bd-1f9d-4d44-87cd-2206587690ff",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "invitedBy": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
       "email": "contractor.ops@example.test",
       "role": "member",
       "status": "pending",
-      "token": "HWR6CCPWq-gqxw2EWcYyIkpA",
-      "expiresAt": "2026-09-24T12:59:29.192Z",
-      "createdAt": "2026-09-21T12:59:29.192Z"
+      "token": "3pqItgEN7OakhQxKz5nsUeKw",
+      "expiresAt": "2026-09-30T15:27:03.792Z",
+      "createdAt": "2026-09-20T19:27:03.792Z"
     }
   ],
   "sharedLinks": [
     {
-      "id": "2a3f555f-478f-46ff-bdfe-c421d70301e1",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
+      "id": "9c5ca62f-e93e-4e14-ad80-4a47b87c0436",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
       "objectType": "document",
-      "objectId": "f21d4a5d-7de9-4a44-b68c-60ce59fb41d6",
-      "createdBy": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "token": "9pVK_WyJWEv7OclLL91_dfWB",
+      "objectId": "0abf75c0-7917-4e4c-b012-45e99550f687",
+      "createdBy": "3c95a13d-282a-4f08-ab3a-460faac318bf",
+      "token": "wah8uWILIiowtFni0yrE2Na_",
       "permission": "view",
-      "expiresAt": "2026-10-01T12:59:29.192Z",
-      "createdAt": "2026-09-20T14:59:29.192Z"
+      "expiresAt": "2026-09-30T15:27:03.792Z",
+      "createdAt": "2026-09-21T12:27:03.792Z"
     },
     {
-      "id": "beaf4bfb-a0c0-4f4b-9f5b-6d81027cd84d",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
+      "id": "bf86b874-4284-4227-a464-dc1e9f1af612",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
       "objectType": "file",
-      "objectId": "9e9fe474-1493-431f-99b0-358e2e5f5bac",
-      "createdBy": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "token": "Jh_NA-1bLASkcPvK0reV51GG",
+      "objectId": "f7cc9220-68f8-4f56-9277-8eea7573fa1b",
+      "createdBy": "3c95a13d-282a-4f08-ab3a-460faac318bf",
+      "token": "8knKYtsv9h5Ywc8kCfCxq9Pb",
       "permission": "view",
-      "expiresAt": "2026-10-04T12:59:29.192Z",
-      "createdAt": "2026-09-21T05:59:29.192Z"
+      "expiresAt": "2026-10-05T15:27:03.792Z",
+      "createdAt": "2026-09-20T00:27:03.792Z"
     },
     {
-      "id": "ecede4c2-6a11-4a69-8a85-9bf85dced410",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
+      "id": "caf1a4fb-6487-453a-805e-d07861675828",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
       "objectType": "document",
-      "objectId": "3c6e1e3b-32b3-430e-9bda-9e09ea46db06",
-      "createdBy": "a488d681-610d-4059-acb5-2491269975be",
-      "token": "rWlXt5ubRdHUgPHz8iD8WS2Y",
+      "objectId": "f9382aa1-95b9-4abd-89bc-bb812ef22299",
+      "createdBy": "8688086e-cf7a-40eb-aee1-82535ef99a96",
+      "token": "zDGk2yINHrBO7Dxv72ox3u9F",
       "permission": "view",
-      "expiresAt": "2026-10-01T12:59:29.192Z",
-      "createdAt": "2026-09-20T14:59:29.192Z"
+      "expiresAt": "2026-09-25T15:27:03.792Z",
+      "createdAt": "2026-09-20T12:27:03.792Z"
     }
   ],
   "messages": [
     {
-      "id": "227d9e22-f0e4-4e61-80af-78f1fd10ace1",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "teamId": "fccaac15-01aa-4290-af2e-7cdb3f3e67b1",
-      "authorId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "id": "1c9f0580-5f65-4aba-b54c-50cc447d0097",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "teamId": "97e04473-8905-4d2b-8ff0-66c9a64be9f6",
+      "authorId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "body": "Customer steering call moved to Thursday.",
-      "createdAt": "2026-09-21T06:59:29.192Z"
+      "createdAt": "2026-09-21T09:27:03.792Z"
     },
     {
-      "id": "8e1b731c-ba6f-487d-a781-2f1fed226bb2",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "teamId": "316dad2e-af1a-450d-8ddf-e2e46ee6c3d3",
-      "authorId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
+      "id": "453b2945-504d-40e3-9526-84864c94f95a",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "teamId": "152df4c6-d695-4f51-8426-4f3317a96e65",
+      "authorId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
       "body": "Warehouse sandbox credentials rotated.",
-      "createdAt": "2026-09-21T06:59:29.192Z"
+      "createdAt": "2026-09-21T09:27:03.792Z"
     },
     {
-      "id": "f417e848-bab0-462c-8567-22cb317ba7bf",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "teamId": "fd49a952-6cf0-4273-9de7-965e1ef81df6",
-      "authorId": "e630eaf0-ca4e-494a-9ddd-cf4fee8dc5b0",
+      "id": "063a2640-7216-4987-8754-b87323faff47",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "teamId": "10528c8f-7774-4595-a0df-506103b3c8e2",
+      "authorId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
       "body": "Partner pilot scope approved.",
-      "createdAt": "2026-09-21T06:59:29.192Z"
+      "createdAt": "2026-09-21T09:27:03.792Z"
     }
   ],
   "calendarEvents": [
     {
-      "id": "a0a4399d-bfcb-4768-b4e3-25072f3423a8",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "fbb8de4c-2a2c-48f0-8c6b-8b68b195ea75",
+      "id": "cabd003b-6c4b-470c-b30c-ed6b9bce0d23",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "d12f2f25-d8ed-4209-b51f-909a1183b5fe",
       "title": "Launch readiness review",
-      "startsAt": "2026-09-23T12:59:29.192Z",
-      "endsAt": "2026-09-21T14:59:29.192Z",
+      "startsAt": "2026-09-23T15:27:03.792Z",
+      "endsAt": "2026-09-21T17:27:03.792Z",
       "visibility": "organization"
     },
     {
-      "id": "ebabf239-bf0c-44d7-aa82-dfa821d2570e",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "projectId": "2003c725-1786-47c0-8a7f-9f08f11805d8",
+      "id": "ec7c32db-8afe-45d3-9115-944f8bcc5448",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "projectId": "66169026-50aa-4930-9284-eff0133ac8e4",
       "title": "Finance working session",
-      "startsAt": "2026-09-25T12:59:29.192Z",
-      "endsAt": "2026-09-21T14:59:29.192Z",
+      "startsAt": "2026-09-25T15:27:03.792Z",
+      "endsAt": "2026-09-21T17:27:03.792Z",
       "visibility": "organization"
     },
     {
-      "id": "3c790ee9-72c9-402a-b9a5-453e6a5a5464",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "projectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
+      "id": "ed6fd1bf-6ec8-4846-bfcb-67edf6403532",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "projectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
       "title": "Partner import rehearsal",
-      "startsAt": "2026-09-24T12:59:29.192Z",
-      "endsAt": "2026-09-21T14:59:29.192Z",
+      "startsAt": "2026-09-24T15:27:03.792Z",
+      "endsAt": "2026-09-21T17:27:03.792Z",
       "visibility": "organization"
     }
   ],
   "notifications": [
     {
-      "id": "8875236b-12d8-4385-976a-eb26a1290213",
-      "userId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "a8b572d5-9f40-4d73-9319-e26ad771659a",
+      "userId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "message": "New integration health alert",
       "objectType": "integration",
-      "objectId": "42387ad0-5cbf-4297-ba44-f3c73c3ba04e",
+      "objectId": "4785eaca-a162-4023-86f8-c9e2cac97f3a",
       "read": false,
-      "createdAt": "2026-09-21T04:59:29.192Z"
+      "createdAt": "2026-09-21T07:27:03.792Z"
     },
     {
-      "id": "19576101-eb18-4c31-a16e-cb0cd8e9949d",
-      "userId": "1bb9ecdb-0de6-4968-939d-2988c903e907",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "9968dc41-39bd-4791-8d7d-e5ad396b64fa",
+      "userId": "3c95a13d-282a-4f08-ab3a-460faac318bf",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "message": "You were mentioned in a task comment",
       "objectType": "task",
-      "objectId": "a31f299e-fa15-4fe7-bd37-8b046b8f6c05",
+      "objectId": "02ae60c6-f01e-4e3e-a34b-dc884557fc69",
       "read": false,
-      "createdAt": "2026-09-21T04:59:29.192Z"
+      "createdAt": "2026-09-21T07:27:03.792Z"
     },
     {
-      "id": "9e226627-8449-4886-a085-6235d7db24d8",
-      "userId": "f04edbd7-4f37-45ac-8cbd-c5bbc8936d97",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
+      "id": "8b491f7a-430f-4e23-94b1-56641d979fb1",
+      "userId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
       "message": "Invoice export finished processing",
       "objectType": "report",
-      "objectId": "c8ba59d0-985d-4a2f-9da8-edcded325469",
+      "objectId": "d4fac3e8-c74f-43ae-9f82-853c4c5bd761",
       "read": false,
-      "createdAt": "2026-09-21T04:59:29.192Z"
+      "createdAt": "2026-09-21T07:27:03.792Z"
     },
     {
-      "id": "75cb2224-e430-4c7f-b845-034a4387067f",
-      "userId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "6fa82ca4-bbfb-4838-9d1a-ed7d3542ddec",
+      "userId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "message": "Webhook delivery recovered",
       "objectType": "webhook",
-      "objectId": "e14ba71d-953f-44a6-9f44-f2591002a1e6",
+      "objectId": "91a2d12a-1d03-4e2f-a7e9-7b9e67c841f1",
       "read": false,
-      "createdAt": "2026-09-21T04:59:29.192Z"
+      "createdAt": "2026-09-21T07:27:03.792Z"
     },
     {
-      "id": "6b754e00-ef67-4592-afe9-34c7deb014b6",
-      "userId": "a488d681-610d-4059-acb5-2491269975be",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
+      "id": "0e023373-cfc7-4cd4-a54d-59c7091804f9",
+      "userId": "8688086e-cf7a-40eb-aee1-82535ef99a96",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
       "message": "Partner portal pilot has a new task",
       "objectType": "project",
-      "objectId": "eaaecb31-4eb1-4a2d-be96-ef1fd2e5804a",
+      "objectId": "6848bd14-5d9c-4404-858f-b47e0030cad0",
       "read": false,
-      "createdAt": "2026-09-21T04:59:29.192Z"
+      "createdAt": "2026-09-21T07:27:03.792Z"
     }
   ],
   "auditLogs": [
     {
-      "id": "fa13b002-3c94-47eb-ae5d-105cc7f64c0c",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "actorId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "id": "cf602c28-ce9e-4a4a-87a1-6d0f36026f10",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "actorId": "86568e74-aa2e-4c52-97e0-35d930f1c3e8",
       "action": "organization.updated",
       "targetType": "organization",
-      "targetId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "ip": "198.51.100.121",
-      "createdAt": "2026-09-21T00:59:29.192Z"
+      "targetId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "ip": "198.51.100.76",
+      "createdAt": "2026-09-21T03:27:03.792Z"
     },
     {
-      "id": "a88fc4d0-db65-4716-b7ef-2c7c3e9a6e8c",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "actorId": "a39e9909-26fe-4720-bf90-530fad8feea1",
+      "id": "245f10e2-5b8d-4b7e-98af-46871b646c9b",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "actorId": "4da33fec-a245-45bf-992c-98197a04cff6",
       "action": "webhook.created",
       "targetType": "webhook",
-      "targetId": "400718ed-8c4c-436d-bfa7-6a41c138ffca",
-      "ip": "198.51.100.117",
-      "createdAt": "2026-09-21T00:59:29.192Z"
+      "targetId": "88d3d39a-3ce8-4ad5-b53b-870f086c60f2",
+      "ip": "198.51.100.72",
+      "createdAt": "2026-09-21T03:27:03.792Z"
     },
     {
-      "id": "33b87fcf-0055-4386-8f21-a2b75ea19bfc",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "actorId": "e5e248fc-a1b1-4281-aff7-bbe11bca023f",
+      "id": "bb7bbd0a-ff22-41b3-b61a-67e72cd94a39",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "actorId": "e35203c3-5abb-4f39-a0ef-d8247faf8efd",
       "action": "document.updated",
       "targetType": "document",
-      "targetId": "f797c485-8c9a-42f3-b353-fd3ab9429261",
+      "targetId": "0b22be97-bcb9-4323-8582-c24ccc39e613",
       "ip": "198.51.100.121",
-      "createdAt": "2026-09-21T00:59:29.192Z"
+      "createdAt": "2026-09-21T03:27:03.792Z"
     },
     {
-      "id": "0c8e86d4-f31c-4f40-8667-58a74c54449a",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "actorId": "4a25b4c8-3905-4616-bf83-8137a97b3fdf",
+      "id": "13042322-946b-48f5-bfe1-c7f30db30f82",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "actorId": "95745fdc-ce3d-43da-9113-301186699c02",
       "action": "integration.connected",
       "targetType": "integration",
-      "targetId": "7e7bbefe-919a-4786-bc48-b0522b472ebd",
-      "ip": "198.51.100.72",
-      "createdAt": "2026-09-21T00:59:29.192Z"
+      "targetId": "faa7a988-4597-4326-820b-fa884bc06939",
+      "ip": "198.51.100.77",
+      "createdAt": "2026-09-21T03:27:03.792Z"
     }
   ],
   "emailChangeRequests": [],
@@ -1480,68 +1480,199 @@
   "exportJobs": [],
   "webhookDeliveries": [
     {
-      "id": "15612fd4-cdf1-4d33-a926-489be0d93161",
-      "webhookId": "400718ed-8c4c-436d-bfa7-6a41c138ffca",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "status": "delivered",
-      "responseCode": 202,
-      "createdAt": "2026-09-20T04:59:29.192Z"
+      "id": "3c9e13b0-eeb0-4504-85e3-9e8fd017c677",
+      "webhookId": "88d3d39a-3ce8-4ad5-b53b-870f086c60f2",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "status": "retrying",
+      "responseCode": 504,
+      "createdAt": "2026-09-18T17:27:03.793Z"
     },
     {
-      "id": "4ebff281-83fe-4ec7-98b5-c50eb6f3a6cd",
-      "webhookId": "ad1ba228-4530-4abf-a93b-50562748ad21",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "status": "delivered",
-      "responseCode": 202,
-      "createdAt": "2026-09-21T04:59:29.192Z"
+      "id": "f0faebee-09c2-4dbf-964a-1b25d24eb405",
+      "webhookId": "57d3bc92-ba8f-4a97-b95e-eb1506d7eb8c",
+      "orgId": "0a52e6b3-6ba2-4d18-92b6-3cae5665b33a",
+      "status": "retrying",
+      "responseCode": 504,
+      "createdAt": "2026-09-21T10:27:03.793Z"
     },
     {
-      "id": "8ed6c5f2-9cb5-4ab5-9edf-680bec47a11b",
-      "webhookId": "e14ba71d-953f-44a6-9f44-f2591002a1e6",
-      "orgId": "947e251a-af8f-44ce-b0fd-4be092616781",
-      "status": "delivered",
+      "id": "bb57fc92-1f86-4fc0-806a-22069a007529",
+      "webhookId": "91a2d12a-1d03-4e2f-a7e9-7b9e67c841f1",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "status": "retrying",
       "responseCode": 202,
-      "createdAt": "2026-09-19T13:59:29.192Z"
+      "createdAt": "2026-09-20T18:27:03.793Z"
     }
   ],
   "training": {
-    "sessionId": 42723,
-    "seed": "1789995569188-3QLGlj-LAh0",
-    "createdAt": "2026-09-21T12:59:29.194Z",
+    "sessionId": 91533,
+    "seed": "1790004423785-u6mtW3lJzHU",
+    "createdAt": "2026-09-21T15:27:03.794Z",
     "difficulty": 5,
     "activeScenario": {
-      "id": "65a502cf-b00e-4b1a-8163-1356ba8961e8",
-      "publicId": "JD0bhpnjqLk",
-      "activatedAt": "2026-09-21T12:59:29.194Z",
-      "class": "B2",
+      "id": "f1635e28-ed08-4433-a65c-337153e1b009",
+      "publicId": "93BRH1NrojM",
+      "activatedAt": "2026-09-21T15:27:03.794Z",
+      "class": "C1",
       "difficulty": 5,
-      "routeKey": "mobile.report.summary",
+      "routeKey": "reports.export",
       "module": "Reports",
-      "objectType": "report",
-      "operation": "read",
-      "endpoint": "GET /api/mobile/v1/reports/{reportId}/summary",
-      "objectId": "c8ba59d0-985d-4a2f-9da8-edcded325469",
-      "orgId": "51f465bd-5440-4647-8055-2aea7baf47c9",
-      "attackerUserId": null,
-      "victimUserId": "ec99a38e-b6c0-483a-bdb5-ca245c3c8e04",
+      "objectType": "report export",
+      "operation": "export",
+      "endpoint": "POST /api/v1/reports/{reportId}/export",
+      "objectId": "c45427f9-6796-4cb1-98e8-3571beb6d1ce",
+      "orgId": "07fe00ba-092e-4558-be16-b23d69dceb22",
+      "attackerUserId": "95745fdc-ce3d-43da-9113-301186699c02",
+      "victimUserId": "861555ae-a071-42ca-ba0d-58578b6ff7c0",
+      "feature": "advanced-report-export",
       "parameter": "reportId",
-      "boundary": "Report summaries should require an authenticated user with organization access.",
-      "impact": "A report can be fetched without a valid session.",
-      "fix": "Run the same authentication and organization authorization middleware on mobile and web reporting routes."
+      "boundary": "Free workspaces should not invoke Business report export jobs.",
+      "impact": "A Free plan administrator can start a premium export job.",
+      "fix": "Perform entitlement checks on the server immediately before creating export jobs."
     },
     "observations": [],
     "solved": null,
     "metrics": {
-      "startedAt": "2026-09-21T12:59:29.194Z",
-      "requestCount": 0,
-      "endpoints": [],
-      "usedUsers": [],
+      "startedAt": "2026-09-21T15:27:03.794Z",
+      "requestCount": 7,
+      "endpoints": [
+        "GET /api/training/status",
+        "GET /api/auth/me",
+        "POST /api/auth/login",
+        "GET /api/v1/dashboard"
+      ],
+      "usedUsers": [
+        "ec792c07-6fc4-4573-b722-5ea9cf0d68de"
+      ],
       "rolesSeen": [],
       "failedVerificationAttempts": 0,
       "verificationAttempts": 0,
       "impactVerified": false
     }
   },
-  "webSessions": [],
-  "requestHistory": []
+  "webSessions": [
+    {
+      "token": "xZhoyUvPDlT8-0J7Cbd3WKApnQywZ2v_",
+      "csrfToken": "EHeXK97EzF-TOEAPdUso0w",
+      "userId": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+      "createdAt": "2026-09-21T15:45:11.602Z",
+      "expiresAt": "2026-09-22T15:45:11.602Z"
+    }
+  ],
+  "requestHistory": [
+    {
+      "id": "54235587-3196-4473-93e7-9b274f9fc68d",
+      "at": "2026-09-21T15:27:03.798Z",
+      "method": "POST",
+      "path": "/api/training/reset",
+      "query": {},
+      "status": 201,
+      "durationMs": 16,
+      "user": null,
+      "auth": "none",
+      "bodyShape": null
+    },
+    {
+      "id": "b0766773-8a6f-40d0-8edc-3d45147b3107",
+      "at": "2026-09-21T15:44:44.385Z",
+      "method": "GET",
+      "path": "/api/training/status",
+      "query": {},
+      "status": 200,
+      "durationMs": 2,
+      "user": null,
+      "auth": "none",
+      "bodyShape": null
+    },
+    {
+      "id": "014aaa85-09c5-49ca-bc16-6bb9a872112b",
+      "at": "2026-09-21T15:44:44.607Z",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "query": {},
+      "status": 401,
+      "durationMs": 1,
+      "user": null,
+      "auth": "none",
+      "bodyShape": null
+    },
+    {
+      "id": "2f1ef923-c650-4ce9-a44f-27f6efd5bbfa",
+      "at": "2026-09-21T15:45:11.603Z",
+      "method": "POST",
+      "path": "/api/auth/login",
+      "query": {},
+      "status": 200,
+      "durationMs": 3,
+      "user": null,
+      "auth": "none",
+      "bodyShape": {
+        "userId": "string"
+      }
+    },
+    {
+      "id": "4c046560-dc23-44b9-8bc3-87bd908c8db4",
+      "at": "2026-09-21T15:45:11.647Z",
+      "method": "GET",
+      "path": "/api/v1/dashboard",
+      "query": {},
+      "status": 200,
+      "durationMs": 4,
+      "user": {
+        "id": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+        "name": "Eve Stone",
+        "email": "eve.stone@example.test"
+      },
+      "auth": "session",
+      "bodyShape": null
+    },
+    {
+      "id": "1401ac0f-212f-407f-b87b-ea093eb5bee7",
+      "at": "2026-09-21T15:46:17.741Z",
+      "method": "GET",
+      "path": "/api/training/status",
+      "query": {},
+      "status": 200,
+      "durationMs": 2,
+      "user": {
+        "id": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+        "name": "Eve Stone",
+        "email": "eve.stone@example.test"
+      },
+      "auth": "session",
+      "bodyShape": null
+    },
+    {
+      "id": "6c0a1244-efd5-4869-8eb0-f32b71dc6c0b",
+      "at": "2026-09-21T15:46:17.747Z",
+      "method": "GET",
+      "path": "/api/auth/me",
+      "query": {},
+      "status": 200,
+      "durationMs": 0,
+      "user": {
+        "id": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+        "name": "Eve Stone",
+        "email": "eve.stone@example.test"
+      },
+      "auth": "session",
+      "bodyShape": null
+    },
+    {
+      "id": "ff48b397-4525-4c76-b283-ee49cfea6295",
+      "at": "2026-09-21T15:46:17.836Z",
+      "method": "GET",
+      "path": "/api/v1/dashboard",
+      "query": {},
+      "status": 200,
+      "durationMs": 1,
+      "user": {
+        "id": "ec792c07-6fc4-4573-b722-5ea9cf0d68de",
+        "name": "Eve Stone",
+        "email": "eve.stone@example.test"
+      },
+      "auth": "session",
+      "bodyShape": null
+    }
+  ]
 }

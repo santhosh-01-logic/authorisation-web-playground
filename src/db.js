@@ -4,8 +4,12 @@ import { fileURLToPath } from "node:url";
 import { createSession } from "./seed.js";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-export const DATA_DIR = path.resolve(__dirname, "../data");
-export const DATA_FILE = path.join(DATA_DIR, "session.json");
+export const DATA_DIR = process.env.NEXORA_DATA_DIR
+  ? path.resolve(process.env.NEXORA_DATA_DIR)
+  : path.resolve(__dirname, "../data");
+export const DATA_FILE = process.env.NEXORA_DATA_FILE
+  ? path.resolve(process.env.NEXORA_DATA_FILE)
+  : path.join(DATA_DIR, "session.json");
 
 let memoryDb = null;
 

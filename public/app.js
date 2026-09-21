@@ -337,7 +337,7 @@ async function viewProjects() {
   return `
     <div class="view-head">
       <div><h1>Projects</h1><p class="muted">${projects.pagination.total} visible projects</p></div>
-      <button class="button" data-legacy-save-project="${h(selected || "")}">Save Configuration</button>
+      <button class="button" data-save-project="${h(selected || "")}">Save Configuration</button>
     </div>
     <div class="split">
       <div class="table-wrap">
@@ -496,7 +496,6 @@ async function viewSettings() {
         <h2>Verification</h2>
         <label>Request ID<input name="requestId" /></label>
         <label>Code<input name="code" /></label>
-        <label>Account ID<input name="userId" /></label>
         <button class="button primary" type="submit">Verify</button>
       </form>
     </div>
@@ -640,9 +639,9 @@ async function onClick(event) {
     await renderView();
     return;
   }
-  const legacy = event.target.closest("[data-legacy-save-project]");
-  if (legacy && legacy.dataset.legacySaveProject) {
-    await api(`/api/legacy/v1/projects/${encodeURIComponent(legacy.dataset.legacySaveProject)}/configuration`, {
+  const saveProject = event.target.closest("[data-save-project]");
+  if (saveProject && saveProject.dataset.saveProject) {
+    await api(`/api/v2/projects/${encodeURIComponent(saveProject.dataset.saveProject)}`, {
       method: "PATCH",
       body: { settings: { externalSharing: true }, health: "watch" }
     });
@@ -718,8 +717,7 @@ async function onSubmit(event) {
         method: "POST",
         body: {
           requestId: values.requestId,
-          code: values.code,
-          userId: values.userId || undefined
+          code: values.code
         }
       });
       document.querySelector("#settings-result").innerHTML = `<pre class="pre">${h(JSON.stringify(result, null, 2))}</pre>`;
