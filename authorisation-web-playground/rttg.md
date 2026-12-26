@@ -1,0 +1,1 @@
+ff![1c76cfbc-e0c5-446f-8f04-5b34777d4548](../assets/rttg/1c76cfbc-e0c5-446f-8f04-5b34777d4548.jpg)
